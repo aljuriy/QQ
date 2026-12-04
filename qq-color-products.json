@@ -3110,6 +3110,26 @@
     }
 
 
-    
+    ,
+
+    {
+      "model": "021530",
+      "products": [
+        {
+          "id": "849886878",
+          "sku": "02-1530-06",
+          "color": "لون 1",
+          "url": "https://qq-fashion.com/فستان-همس-الزهور-بليسيه-ناعم-1687306991/p849886878",
+          "image": "https://cdn.salla.sa/PdzzEO/d97c365d-fb19-4e58-930e-18359ebd2c89-375x500-gcvbt14hIdLc4aoiv9trfNdspNH0Iuph5jC6y7fu.png"
+        },
+        {
+          "id": "1799139986",
+          "sku": "02-1530-08",
+          "color": "لون 2",
+          "url": "https://qq-fashion.com/فستان-همس-الزهور-بليسيه-ناعم-1687306991/p1799139986",
+          "image": "https://cdn.salla.sa/PdzzEO/70fda2ed-d4c5-41c8-b1f6-4fd5b7aab09f-333.33333333333x500-oak2Dk0tOFbXlJnhbGjqsEzaXLFw9KsYCGm7BOim.png"
+        }
+      ]
+    }
       ]
     }
