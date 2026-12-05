@@ -3130,6 +3130,46 @@
           "image": "https://cdn.salla.sa/PdzzEO/70fda2ed-d4c5-41c8-b1f6-4fd5b7aab09f-333.33333333333x500-oak2Dk0tOFbXlJnhbGjqsEzaXLFw9KsYCGm7BOim.png"
         }
       ]
+    },
+
+    {
+      "model": "021614",
+      "products": [
+        {
+          "id": "1199216237",
+          "sku": "02161418",
+          "color": "لون 1",
+          "url": "https://qq-fashion.com/فستان-فاخر-بثنيات-أنيقة-1199216237/p1199216237",
+          "image": "https://cdn.salla.sa/PdzzEO/ab1850bb-7d29-4fc3-88ea-110b0a129744-279.66607036374x500-6a40FratqIMOxwPQZAsjZgey7AnQj8uLrzTW6AbM.png"
+        },
+        {
+          "id": "714038189",
+          "sku": "02-1614-18",
+          "color": "لون 2",
+          "url": "https://qq-fashion.com/فستان-فاخر-بثنيات-أنيقة-714038189/p714038189",
+          "image": "https://cdn.salla.sa/PdzzEO/0457185f-3393-4df5-ba7a-ccbf778d1132-333.44709897611x500-k3kieCAS5t3EtR082DK2CX4iPKnej4hmr9lW5mj3.jpg"
+        }
+      ]
+    },
+
+    {
+      "model": "021443",
+      "products": [
+        {
+          "id": "735728915",
+          "sku": "02144323",
+          "color": "لون 1",
+          "url": "https://qq-fashion.com/فستان-طويل-بتفاصيل-زهور-أنيقة-735728915/p735728915",
+          "image": "https://cdn.salla.sa/PdzzEO/2704010f-80fa-4f0f-b1a6-f598ba28a9d3-333.21247280638x500-KYZtn84YSmfRslAGGK8wsdWneCL0reUrI8t6sbOY.jpg"
+        },
+        {
+          "id": "1928901852",
+          "sku": "02-1443-06",
+          "color": "لون 2",
+          "url": "https://qq-fashion.com/فستان-طويل-بتفاصيل-زهور-أنيقة-735728915/p1928901852",
+          "image": "https://cdn.salla.sa/PdzzEO/845d10e9-39bd-4c6e-b474-a545c0f4c3a2-333.33333333333x500-u6xo1oMbm8UlLbuEcev2jPUGjL0DvlLJEWLNV3nM.png"
+        }
+      ]
     }
       ]
     }
